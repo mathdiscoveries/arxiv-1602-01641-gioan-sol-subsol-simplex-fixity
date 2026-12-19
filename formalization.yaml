@@ -18,12 +18,12 @@ sources:
   - title: "Resolution of Two Conjectures of Gioan, Sol and Subsol on Formally Fixed Simplex Orientations"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity"
+    id: "https://doi.org/10.5281/zenodo.25403422"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity"
+    location: "https://doi.org/10.5281/zenodo.25403422"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity."
   - title: "Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices"
     authors:
       - "Emeric Gioan"
