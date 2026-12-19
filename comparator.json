@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GioanSimplexFixity.fixed_exists_onePerCoordinate",
+    "GioanSimplexFixity.fixed_iff_formallyFixed",
+    "GioanSimplexFixity.det_eq_sum_expansion",
+    "GioanSimplexFixity.fixed_of_formallyFixedByExpansion",
+    "GioanSimplexFixity.counterexample_isLinear",
+    "GioanSimplexFixity.counterexample_alwaysPos",
+    "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion",
+    "GioanSimplexFixity.not_conjecture_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

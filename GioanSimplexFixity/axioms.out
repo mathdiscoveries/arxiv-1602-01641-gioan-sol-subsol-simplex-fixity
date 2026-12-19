@@ -1,0 +1,10 @@
+'GioanSimplexFixity.fixed_exists_onePerCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.fixed_iff_formallyFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.det_eq_sum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.fixed_of_formallyFixedByExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.counterexample_isLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.counterexample_alwaysPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GioanSimplexFixity.counterexample_not_formallyFixedByExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GioanSimplexFixity.not_conjecture_2' depends on axioms: [propext, Classical.choice, Quot.sound]

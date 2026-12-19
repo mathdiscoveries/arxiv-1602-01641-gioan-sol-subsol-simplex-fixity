@@ -1,0 +1,46 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Resolution of Two Conjectures of Gioan, Sol and Subsol on Formally Fixed Simplex Orientations",
+  "description": "Standalone Lean 4.35 + Mathlib formalization resolving Conjectures 1 and 2 of Emeric Gioan, Kevin Sol and Gérard Subsol (arXiv:1602.01641v1). All 8 of 8 compared theorems are proved unconditionally (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 8 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only). Conjecture 1 is proved in every dimension: a linear ordering configuration is fixed if and only if it is formally fixed. Conjecture 2 is refuted by five points in dimension four whose determinant is always positive although no column expansion has a definite formal sign. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "discrete geometry",
+    "simplex orientation",
+    "oriented matroids",
+    "determinant sign",
+    "counterexample"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1602.01641",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://oeis.org/A201973",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10208-014-9239-3",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

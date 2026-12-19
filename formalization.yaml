@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Resolution of Two Conjectures of Gioan, Sol and Subsol on Formally Fixed Simplex Orientations"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization resolving Conjectures 1 and 2 of Emeric Gioan, Kevin Sol and Gérard Subsol (arXiv:1602.01641v1), with all 8 of 8 compared theorems proved unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). Prescribe a strict total order on d+1 labelled points in each of d coordinates. The configuration is fixed if the orientation determinant has the same nonzero sign for all real points obeying these orders. Conjecture 1 is proved in every dimension: a configuration is fixed if and only if the determinant is a sum of signed products of same-coordinate differences whose formal signs all agree. Conjecture 2 asked whether one column subtraction and expansion always certifies this. It is refuted by five points in dimension four. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.MG", "math.CO", "cs.CG"]
+  msc2020: ["52C35", "52C40", "15A15"]
+
+sources:
+  - title: "Resolution of Two Conjectures of Gioan, Sol and Subsol on Formally Fixed Simplex Orientations"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices"
+    authors:
+      - "Emeric Gioan"
+      - "Kevin Sol"
+      - "Gérard Subsol"
+    id: "arxiv:1602.01641"
+    type: paper
+    location: "https://arxiv.org/abs/1602.01641"
+    relationship: background
+    note: "Open-access preprint arXiv:1602.01641v1 (4 February 2016), read in full text; Section 2.1 defines configurations and fixity, Section 3.2 states Conjecture 1, and Section 3.3 states Observation 2 and Conjecture 2. Kevin Sol's 2013 Ph.D. dissertation (Une approche combinatoire novatrice fondée sur les matroïdes orientés pour la caractérisation de la morphologie 3D des structures anatomiques, Université Montpellier 2 / LIRMM, HAL tel-01375728) was checked via HAL API metadata only because direct PDF download on the HAL server is disallowed by robots.txt."
+  - title: "Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices"
+    authors:
+      - "Emeric Gioan"
+      - "Kevin Sol"
+      - "Gérard Subsol"
+    id: "https://cccg.ca/proceedings/2011/papers/paper74.pdf"
+    type: paper
+    location: "https://cccg.ca/proceedings/2011/papers/paper74.pdf"
+    relationship: background
+    note: "Preliminary conference version in Proceedings of the 23rd Canadian Conference on Computational Geometry (CCCG 2011), Toronto, ON, August 2011, paper 74, 6 pp., read in full text; classifies dimensions 2 and 3 and introduces the inductive cofactor-expansion method."
+  - title: "OEIS Sequence A201973: Numbers of configurations of n-1 linear orderings on {1..n} up to equivalence"
+    authors:
+      - "Kevin Sol"
+    id: "https://oeis.org/A201973"
+    type: other
+    location: "https://oeis.org/A201973"
+    relationship: background
+    note: "Contributed by Kevin Sol (December 2011; extended with a(6) = 71,965,235 in May 2012) and cited jointly in arXiv:1602.01641v1. Supplies the previously known equivalence-class totals (1, 2, 21, 5097, 71965235 for n = 2..6) and equivalence convention against which the companion paper's supporting small-dimension census is checked; the census itself is verified by exact integer arithmetic outside Lean and is not formalized in this Lean library."
+  - title: "Sign Conditions for Injectivity of Generalized Polynomial Maps with Applications to Chemical Reaction Networks and Real Algebraic Geometry"
+    authors:
+      - "Stefan Müller"
+      - "Elisenda Feliu"
+      - "Georg Regensburger"
+      - "Carsten Conradi"
+      - "Anne Shiu"
+      - "Alicia Dickenstein"
+    id: "https://doi.org/10.1007/s10208-014-9239-3"
+    type: paper
+    location: "Foundations of Computational Mathematics 16(1) (2016), 69-97; preprint arXiv:1311.5493 (25 pp.)"
+    relationship: background
+    note: "Lemma 2.12 and Theorem 2.13 read directly in open-access preprint arXiv:1311.5493 (pp. 11-13; paywalled journal version not read). Lemma 2.12 proves the general positive-orthant sign criterion for nonzero homogeneous polynomials of degree at most one in each variable; the present Lean library proves the self-contained specialization to consecutive-gap determinant expansions directly."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization resolving Conjectures 1 and 2 of Gioan, Sol and Subsol (arXiv:1602.01641v1), proving all 8 of 8 compared theorems in comparator.json (zero external Lean barriers; GioanSimplexFixity/Verify.lean checks axioms on all 8 public proved theorems in GioanSimplexFixity; GioanSimplexFixity/Sanity.lean provides 5 hypothesis-satisfiability witnesses and 56 affirmative and negative tests covering all 26 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders). The exhaustive census of five-point configurations in the finding's evidence folder is not formalized."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and GioanSimplexFixity/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled the informal proof and counterexample, Lean 4 formalization, and automated statement-fidelity checking documented in GioanSimplexFixity/fidelity.json, while the Lean 4.35.0 kernel (via lake build and GioanSimplexFixity/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 8 of 8 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements, all 26 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (hypothesis-satisfiability witnesses plus affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in GioanSimplexFixity/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and GioanSimplexFixity/Verify.lean covering all 8 public proved theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "GioanSimplexFixity"
+  theorems:
+    - name: "fixed_exists_onePerCoordinate"
+      informal: "For every fixed linear ordering configuration of d+1 points in dimension d, the determinant is a sum of signed products of same-coordinate differences with exactly one difference per coordinate in each term and a definite formal sign."
+    - name: "fixed_iff_formallyFixed"
+      informal: "Conjecture 1 of Gioan, Sol and Subsol holds in every dimension: a linear ordering configuration is fixed if and only if it is formally fixed."
+    - name: "det_eq_sum_expansion"
+      informal: "Over every commutative ring, subtracting column j from column i and expanding along column i writes the determinant as the sum over coordinates k of (-1)^(i+k+1) (x(i,k) - x(j,k)) times the determinant with point i and coordinate k deleted."
+    - name: "fixed_of_formallyFixedByExpansion"
+      informal: "Observation 2 of the source: a linear ordering configuration that is formally fixed by expansion is fixed."
+    - name: "counterexample_isLinear"
+      informal: "Each coordinate relation of the five-point counterexample is a strict total order."
+    - name: "counterexample_alwaysPos"
+      informal: "Every realization of the five-point counterexample has positive determinant."
+    - name: "counterexample_not_formallyFixedByExpansion"
+      informal: "The five-point counterexample is not formally fixed by expansion."
+    - name: "not_conjecture_2"
+      informal: "Conjecture 2 of Gioan, Sol and Subsol is false."

@@ -1,0 +1,1812 @@
+{
+  "status": "PASS",
+  "verify_file": "GioanSimplexFixity/Verify.lean",
+  "print_axioms_statements": 8,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 105,
+      "kind": "nat_truncating_sub",
+      "declaration": "GioanSimplexFixity.Diff.poly",
+      "snippet": "MvPolynomial.X (t.left, t.coord) - MvPolynomial.X (t.right, t.coord)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "GioanSimplexFixity.FSign.sum",
+      "details": [
+        "List.sum"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "nat_truncating_sub",
+      "declaration": "GioanSimplexFixity.det_eq_sum_expansion",
+      "snippet": "(pointMatrix x).det = ∑ k : Fin (d + 1), (-1) ^ (i.val + k.val + 1) * (x i k - x j k) *",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "GioanSimplexFixity.expansionSign",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "GioanSimplexFixity",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GioanSimplexFixity/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "58e0b4f5cdf11e19cb48c3a70b5e66b66795db8e2d1aafc2e3ea7cd607ed06ed",
+  "per_file_sha256": {
+    "GioanSimplexFixity.lean": "eb4284a907c8c8c28cba4192d00347510749c54d4bbe695b74fcb52cfbae8287",
+    "GioanSimplexFixity/Basic.lean": "2ae9f8562803cacb905fda1770e16d58ccc69fbcb8d1c76748a8d2c78067ff36",
+    "GioanSimplexFixity/Defs.lean": "bbbf37ed181f1d941b5fba6fc99a6b123fbb80e8ea86273f2f74fb4b0f7124f6",
+    "GioanSimplexFixity/Sanity.lean": "c4840abdd498b2f1f6a79dc563b40eaa04a74f40605cb697d662f81a1bafc9dc",
+    "GioanSimplexFixity/Verify.lean": "fd08d891dae4769a020ccd9001db68949efe0bba215afc25a2d2ca335f2371d0"
+  },
+  "inputs_sha256": {
+    "GioanSimplexFixity/Verify.lean": "fd08d891dae4769a020ccd9001db68949efe0bba215afc25a2d2ca335f2371d0",
+    "GioanSimplexFixity.lean": "eb4284a907c8c8c28cba4192d00347510749c54d4bbe695b74fcb52cfbae8287",
+    "GioanSimplexFixity/Basic.lean": "2ae9f8562803cacb905fda1770e16d58ccc69fbcb8d1c76748a8d2c78067ff36",
+    "GioanSimplexFixity/Defs.lean": "bbbf37ed181f1d941b5fba6fc99a6b123fbb80e8ea86273f2f74fb4b0f7124f6",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "fb7a92a24c84f96d451ebce0da2b7d23e5b10ca19b40bb6d1f715def03cb77e1"
+  },
+  "per_file_code_signatures": {
+    "GioanSimplexFixity.lean": {
+      "code_sha256": "69b61daf2626add3fcd5475617f1e55384202cafc7f9a1393d80eac9fc6adf21",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GioanSimplexFixity/Basic.lean": {
+      "code_sha256": "adfb13720a7e9568217fcce6d9ee65a1a634aa9a476f7070bf7e763946e81719",
+      "code_lines": 741,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "mod_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "mod_doc"
+        ],
+        [
+          395,
+          false,
+          "mod_doc"
+        ],
+        [
+          481,
+          false,
+          "mod_doc"
+        ],
+        [
+          481,
+          false,
+          "decl_doc"
+        ],
+        [
+          515,
+          false,
+          "decl_doc"
+        ],
+        [
+          530,
+          false,
+          "mod_doc"
+        ],
+        [
+          530,
+          false,
+          "decl_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          598,
+          false,
+          "mod_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          629,
+          false,
+          "mod_doc"
+        ],
+        [
+          666,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ],
+        [
+          734,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GioanSimplexFixity/Defs.lean": {
+      "code_sha256": "445746fcae1a6545709d9778ff47e40bad55d2ae2a5e6fdee6560f601c201f4b",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GioanSimplexFixity/Sanity.lean": {
+      "code_sha256": "71beeefe129c6653e3e5d4e521abe4384ff84d91f90bf9f1cfd0497f8ad03fbb",
+      "code_lines": 379,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "mod_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "mod_doc"
+        ],
+        [
+          164,
+          false,
+          "mod_doc"
+        ],
+        [
+          216,
+          false,
+          "mod_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          370,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GioanSimplexFixity/Verify.lean": {
+      "code_sha256": "1e5f10f23840d6ec1d44c797af9ef4682da39a6795ff5804125b332fa43f215c",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "fb7a92a24c84f96d451ebce0da2b7d23e5b10ca19b40bb6d1f715def03cb77e1",
+    "lakefile.toml": "cd44f78c5934160abd1d67d633e22c39a7c45b5298bb551426d92a55abaa9d85"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GioanSimplexFixity.Sanity.sanity_pos_alwaysNeg",
+      "GioanSimplexFixity.Sanity.sanity_pos_onePerCoordinate",
+      "GioanSimplexFixity.Sanity.counterexample_alwaysPos_nonvacuous",
+      "GioanSimplexFixity.Sanity.sanity_neg_pointMatrix",
+      "GioanSimplexFixity.Sanity.sanity_neg_sum_empty",
+      "GioanSimplexFixity.Sanity.sanity_pos_induced",
+      "GioanSimplexFixity.Sanity.sanity_neg_detSign",
+      "GioanSimplexFixity.Sanity.sanity_pos_detSign_unknown",
+      "GioanSimplexFixity.Sanity.sanity_neg_alwaysNeg",
+      "GioanSimplexFixity.Sanity.sanity_neg_diff",
+      "GioanSimplexFixity.Sanity.sanity_pos_isLinearConfig",
+      "GioanSimplexFixity.Sanity.sanity_pos_add",
+      "GioanSimplexFixity.Sanity.sanity_pos_term_sign",
+      "GioanSimplexFixity.Sanity.sanity_pos_counterexample",
+      "GioanSimplexFixity.Sanity.sanity_pos_diff",
+      "GioanSimplexFixity.Sanity.sanity_pos_expansionSign_unknown",
+      "GioanSimplexFixity.Sanity.sanity_pos_fsign",
+      "GioanSimplexFixity.Sanity.fixed_exists_onePerCoordinate_nonvacuous",
+      "GioanSimplexFixity.Sanity.sanity_neg_expansionSign",
+      "GioanSimplexFixity.Sanity.sanity_pos_sum",
+      "GioanSimplexFixity.Sanity.sanity_neg_term_sign",
+      "GioanSimplexFixity.Sanity.sanity_neg_term_poly",
+      "GioanSimplexFixity.Sanity.sanity_pos_alwaysPos",
+      "GioanSimplexFixity.Sanity.sanity_neg_isLinearConfig",
+      "GioanSimplexFixity.Sanity.sanity_neg_counterexample",
+      "GioanSimplexFixity.Sanity.sanity_pos_counterRank",
+      "GioanSimplexFixity.Sanity.sanity_neg_fixed",
+      "GioanSimplexFixity.Sanity.sanity_neg_config",
+      "GioanSimplexFixity.Sanity.sanity_neg_diff_sign",
+      "GioanSimplexFixity.Sanity.sanity_neg_fsign",
+      "GioanSimplexFixity.Sanity.sanity_neg_onePerCoordinate",
+      "GioanSimplexFixity.Sanity.sanity_neg_diff_poly",
+      "GioanSimplexFixity.Sanity.fixed_of_formallyFixedByExpansion_nonvacuous",
+      "GioanSimplexFixity.Sanity.sanity_pos_detSign",
+      "GioanSimplexFixity.Sanity.sanity_pos_diff_poly",
+      "GioanSimplexFixity.Sanity.sanity_neg_formallyFixedByExpansion",
+      "GioanSimplexFixity.Sanity.sanity_pos_isDetExpression",
+      "GioanSimplexFixity.Sanity.sanity_pos_diff_sign",
+      "GioanSimplexFixity.Sanity.sanity_pos_term_poly",
+      "GioanSimplexFixity.Sanity.sanity_pos_config",
+      "GioanSimplexFixity.Sanity.sanity_pos_expansionSign",
+      "GioanSimplexFixity.Sanity.sanity_neg_induced",
+      "GioanSimplexFixity.Sanity.sanity_neg_sum",
+      "GioanSimplexFixity.Sanity.sanity_neg_add",
+      "GioanSimplexFixity.Sanity.sanity_pos_formallyFixed",
+      "GioanSimplexFixity.Sanity.sanity_pos_formallyFixedByExpansion",
+      "GioanSimplexFixity.Sanity.sanity_pos_pointMatrix",
+      "GioanSimplexFixity.Sanity.sanity_pos_satisfies",
+      "GioanSimplexFixity.Sanity.sanity_pos_fixed",
+      "GioanSimplexFixity.Sanity.sanity_neg_counterRank",
+      "GioanSimplexFixity.Sanity.sanity_neg_formallyFixed",
+      "GioanSimplexFixity.Sanity.fixed_iff_formallyFixed_nonvacuous",
+      "GioanSimplexFixity.Sanity.sanity_pos_mul",
+      "GioanSimplexFixity.Sanity.sanity_neg_isDetExpression",
+      "GioanSimplexFixity.Sanity.sanity_pos_fixed_dimension_zero",
+      "GioanSimplexFixity.Sanity.sanity_neg_satisfies",
+      "GioanSimplexFixity.Sanity.sanity_pos_term",
+      "GioanSimplexFixity.Sanity.sanity_neg_alwaysPos",
+      "GioanSimplexFixity.Sanity.sanity_neg_term",
+      "GioanSimplexFixity.Sanity.sanity_neg_mul",
+      "GioanSimplexFixity.Sanity.det_eq_sum_expansion_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 27,
+    "negative_tests": 25,
+    "errors": []
+  },
+  "declarations_verified": 8,
+  "axioms_stdout_sha256": "f7bc3e003f88b4e8baf7b22cc08afa7a83579ca6801d2d449056c5e518fdbb17",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": "∀ {d : Nat} (C : GioanSimplexFixity.Config (instHAdd.hAdd d 1) d),   GioanSimplexFixity.IsLinearConfig C →     GioanSimplexFixity.Fixed C →       Exists fun L =>         And (GioanSimplexFixity.IsDetExpression L)           (And             (∀ (t : GioanSimplexFixity.Term (instHAdd.hAdd d 1) d),               List.instMembership.mem L t → GioanSimplexFixity.OnePerCoordinate t)             (Ne (GioanSimplexFixity.FSign.sum (List.map (GioanSimplexFixity.Term.sign C) L))               GioanSimplexFixity.FSign.unknown))",
+      "GioanSimplexFixity.fixed_iff_formallyFixed": "∀ {d : Nat} (C : GioanSimplexFixity.Config (instHAdd.hAdd d 1) d),   GioanSimplexFixity.IsLinearConfig C → Iff (GioanSimplexFixity.Fixed C) (GioanSimplexFixity.FormallyFixed C)",
+      "GioanSimplexFixity.det_eq_sum_expansion": "∀ {R : Type u_1} [inst : CommRing R] {d : Nat} (x : Fin (instHAdd.hAdd d 2) → Fin (instHAdd.hAdd d 1) → R)   (i j : Fin (instHAdd.hAdd d 2)),   Ne i j →     Eq (GioanSimplexFixity.pointMatrix x).det       (Finset.univ.sum fun k =>         instHMul.hMul           (instHMul.hMul (instHPow.hPow (-1) (instHAdd.hAdd (instHAdd.hAdd i.val k.val) 1))             (instHSub.hSub (x i k) (x j k)))           (GioanSimplexFixity.pointMatrix fun e b => x (i.succAbove e) (k.succAbove b)).det)",
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": "∀ {d : Nat} (C : GioanSimplexFixity.Config (instHAdd.hAdd d 2) (instHAdd.hAdd d 1)),   GioanSimplexFixity.IsLinearConfig C → GioanSimplexFixity.FormallyFixedByExpansion C → GioanSimplexFixity.Fixed C",
+      "GioanSimplexFixity.counterexample_isLinear": "GioanSimplexFixity.IsLinearConfig GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterexample_alwaysPos": "GioanSimplexFixity.AlwaysPos GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": "Not (GioanSimplexFixity.FormallyFixedByExpansion GioanSimplexFixity.counterexample)",
+      "GioanSimplexFixity.not_conjecture_2": "Not   (∀ (d : Nat) (C : GioanSimplexFixity.Config (instHAdd.hAdd d 2) (instHAdd.hAdd d 1)),     GioanSimplexFixity.IsLinearConfig C →       Iff (GioanSimplexFixity.Fixed C) (GioanSimplexFixity.FormallyFixedByExpansion C))"
+    },
+    "verify_axiom_queries_count": 8,
+    "trusted_definition_surface": [
+      "GioanSimplexFixity.AlwaysNeg (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.AlwaysPos (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Config (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff.coord (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff.left (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff.poly (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff.right (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Diff.sign (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.add (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.add._sparseCasesOn_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.add._sparseCasesOn_2 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.add.match_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.casesOn (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.ctorIdx (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.minus (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.mul (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.mul._sparseCasesOn_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.mul.match_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.plus (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.rec (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.sum (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.sum._f (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.sum.match_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FSign.unknown (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Fixed (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FormallyFixed (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.FormallyFixedByExpansion (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.IsDetExpression (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.IsLinearConfig (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.OnePerCoordinate (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Satisfies (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Term (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Term.factors (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Term.negated (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Term.poly (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.Term.sign (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.counterRank (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.counterRank._proof_1 (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.counterexample (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.detSign (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.expansionSign (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.induced (GioanSimplexFixity.Defs)",
+      "GioanSimplexFixity.pointMatrix (GioanSimplexFixity.Defs)"
+    ],
+    "custom_definition_count": 45,
+    "spec_comparator_checked": 54,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 46,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": "∀ {d : ℕ} (C : GioanSimplexFixity.Config (d + 1) d), GioanSimplexFixity.IsLinearConfig C → GioanSimplexFixity.Fixed C → ∃ (L : List (GioanSimplexFixity.Term (d + 1) d)), GioanSimplexFixity.IsDetExpression L ∧ (∀ t ∈ L, GioanSimplexFixity.OnePerCoordinate t) ∧ GioanSimplexFixity.FSign.sum (List.map (GioanSimplexFixity.Term.sign C) L) ≠ GioanSimplexFixity.FSign.unknown",
+      "GioanSimplexFixity.fixed_iff_formallyFixed": "∀ {d : ℕ} (C : GioanSimplexFixity.Config (d + 1) d), GioanSimplexFixity.IsLinearConfig C → (GioanSimplexFixity.Fixed C ↔ GioanSimplexFixity.FormallyFixed C)",
+      "GioanSimplexFixity.det_eq_sum_expansion": "∀ {R : Type u_1} [inst : CommRing R] {d : ℕ} (x : Fin (d + 2) → Fin (d + 1) → R) (i j : Fin (d + 2)), i ≠ j → (GioanSimplexFixity.pointMatrix x).det = ∑ k : Fin (d + 1), (-1) ^ (↑i + ↑k + 1) * (x i k - x j k) * (GioanSimplexFixity.pointMatrix fun (e : Fin (d + 1)) (b : Fin d) => x (i.succAbove e) (k.succAbove b)).det",
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": "∀ {d : ℕ} (C : GioanSimplexFixity.Config (d + 2) (d + 1)), GioanSimplexFixity.IsLinearConfig C → GioanSimplexFixity.FormallyFixedByExpansion C → GioanSimplexFixity.Fixed C",
+      "GioanSimplexFixity.counterexample_isLinear": "GioanSimplexFixity.IsLinearConfig GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterexample_alwaysPos": "GioanSimplexFixity.AlwaysPos GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": "¬GioanSimplexFixity.FormallyFixedByExpansion GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.not_conjecture_2": "¬∀ (d : ℕ) (C : GioanSimplexFixity.Config (d + 2) (d + 1)), GioanSimplexFixity.IsLinearConfig C → (GioanSimplexFixity.Fixed C ↔ GioanSimplexFixity.FormallyFixedByExpansion C)"
+    },
+    "statement_sha256": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": "24783dfdd2b3e3990e80b98c0accbd4e0e7533cef4246e2348fbb5f7a6e1f4aa",
+      "GioanSimplexFixity.fixed_iff_formallyFixed": "9e5fc092af3fe91b465b0c8dd7a429174113ebfc59e982345519c7df38b1d2d1",
+      "GioanSimplexFixity.det_eq_sum_expansion": "c4f35b976ae4da42c8251eb3e1f030c318e343dae4ce622720cd788d6765ae95",
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": "86b1f21232972bb6c98b662654f77cb362982240f7b097cbe5351c56addc1720",
+      "GioanSimplexFixity.counterexample_isLinear": "5c87a9317889a3136b125973635e4fcb7c0078f024224d2862c6a9c3a24e2f8d",
+      "GioanSimplexFixity.counterexample_alwaysPos": "9a9fd561949d0931ddfa14b3fcdcb26e316603822b873260bfb16f95c8671d39",
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": "b6219fdfc453ca0d121b53fe0c63c0bc6e0a0680a73b80709143553b4b52e737",
+      "GioanSimplexFixity.not_conjecture_2": "638228364da99529fff0a054869e9d67fb512c3be132d376ebb6f03e467c1c99"
+    },
+    "binders": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": 4,
+      "GioanSimplexFixity.fixed_iff_formallyFixed": 3,
+      "GioanSimplexFixity.det_eq_sum_expansion": 7,
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": 4,
+      "GioanSimplexFixity.counterexample_isLinear": 1,
+      "GioanSimplexFixity.counterexample_alwaysPos": 2,
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": 0,
+      "GioanSimplexFixity.not_conjecture_2": 0
+    },
+    "witness_coverage": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": "required",
+      "GioanSimplexFixity.fixed_iff_formallyFixed": "required",
+      "GioanSimplexFixity.det_eq_sum_expansion": "required",
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": "required",
+      "GioanSimplexFixity.counterexample_isLinear": "inapplicable",
+      "GioanSimplexFixity.counterexample_alwaysPos": "required",
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": "inapplicable",
+      "GioanSimplexFixity.not_conjecture_2": "inapplicable"
+    },
+    "nonvacuity": {
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 1) d) (_ : GioanSimplexFixity.IsLinearConfig C) (_ : GioanSimplexFixity.Fixed C), True",
+      "GioanSimplexFixity.fixed_iff_formallyFixed": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 1) d) (_ : GioanSimplexFixity.IsLinearConfig C), True",
+      "GioanSimplexFixity.det_eq_sum_expansion": "∃ (R : Type u_1) (inst : CommRing R) (d : ℕ) (x : Fin (d + 2) → Fin (d + 1) → R) (i : Fin (d + 2)) (j : Fin (d + 2)) (_ : i ≠ j), True",
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 2) (d + 1)) (_ : GioanSimplexFixity.IsLinearConfig C) (_ : GioanSimplexFixity.FormallyFixedByExpansion C), True",
+      "GioanSimplexFixity.counterexample_isLinear": "∃ (b : Fin 4), True",
+      "GioanSimplexFixity.counterexample_alwaysPos": "∃ (x : Fin (4 + 1) → Fin 4 → ℝ) (_ : GioanSimplexFixity.Satisfies GioanSimplexFixity.counterexample x), True",
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": "True",
+      "GioanSimplexFixity.not_conjecture_2": "True"
+    },
+    "witnesses": {
+      "GioanSimplexFixity.counterexample_alwaysPos": [
+        "GioanSimplexFixity.Sanity.counterexample_alwaysPos_nonvacuous"
+      ],
+      "GioanSimplexFixity.counterexample_isLinear": [],
+      "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion": [],
+      "GioanSimplexFixity.det_eq_sum_expansion": [
+        "GioanSimplexFixity.Sanity.det_eq_sum_expansion_nonvacuous"
+      ],
+      "GioanSimplexFixity.fixed_exists_onePerCoordinate": [
+        "GioanSimplexFixity.Sanity.fixed_exists_onePerCoordinate_nonvacuous"
+      ],
+      "GioanSimplexFixity.fixed_iff_formallyFixed": [
+        "GioanSimplexFixity.Sanity.fixed_iff_formallyFixed_nonvacuous"
+      ],
+      "GioanSimplexFixity.fixed_of_formallyFixedByExpansion": [
+        "GioanSimplexFixity.Sanity.fixed_of_formallyFixedByExpansion_nonvacuous"
+      ],
+      "GioanSimplexFixity.not_conjecture_2": []
+    },
+    "surface": [
+      "GioanSimplexFixity.FSign.unknown",
+      "GioanSimplexFixity.FSign",
+      "GioanSimplexFixity.FSign.minus",
+      "GioanSimplexFixity.FSign.plus",
+      "GioanSimplexFixity.Term.sign",
+      "GioanSimplexFixity.Term",
+      "GioanSimplexFixity.Term.mk",
+      "GioanSimplexFixity.Diff",
+      "GioanSimplexFixity.Diff.mk",
+      "GioanSimplexFixity.Diff.sign",
+      "GioanSimplexFixity.Config",
+      "GioanSimplexFixity.FSign.mul",
+      "GioanSimplexFixity.FSign.rec",
+      "GioanSimplexFixity.FSign.sum",
+      "GioanSimplexFixity.FSign.add",
+      "GioanSimplexFixity.OnePerCoordinate",
+      "GioanSimplexFixity.IsDetExpression",
+      "GioanSimplexFixity.pointMatrix",
+      "GioanSimplexFixity.Term.poly",
+      "GioanSimplexFixity.Diff.poly",
+      "GioanSimplexFixity.Fixed",
+      "GioanSimplexFixity.AlwaysNeg",
+      "GioanSimplexFixity.Satisfies",
+      "GioanSimplexFixity.AlwaysPos",
+      "GioanSimplexFixity.IsLinearConfig",
+      "GioanSimplexFixity.FormallyFixed",
+      "GioanSimplexFixity.FormallyFixedByExpansion",
+      "GioanSimplexFixity.expansionSign",
+      "GioanSimplexFixity.induced",
+      "GioanSimplexFixity.detSign",
+      "GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterRank"
+    ],
+    "domain_model_surface": [
+      "GioanSimplexFixity.FSign",
+      "GioanSimplexFixity.Term.sign",
+      "GioanSimplexFixity.Term",
+      "GioanSimplexFixity.Diff",
+      "GioanSimplexFixity.Diff.sign",
+      "GioanSimplexFixity.Config",
+      "GioanSimplexFixity.FSign.mul",
+      "GioanSimplexFixity.FSign.sum",
+      "GioanSimplexFixity.FSign.add",
+      "GioanSimplexFixity.OnePerCoordinate",
+      "GioanSimplexFixity.IsDetExpression",
+      "GioanSimplexFixity.pointMatrix",
+      "GioanSimplexFixity.Term.poly",
+      "GioanSimplexFixity.Diff.poly",
+      "GioanSimplexFixity.Fixed",
+      "GioanSimplexFixity.AlwaysNeg",
+      "GioanSimplexFixity.Satisfies",
+      "GioanSimplexFixity.AlwaysPos",
+      "GioanSimplexFixity.IsLinearConfig",
+      "GioanSimplexFixity.FormallyFixed",
+      "GioanSimplexFixity.FormallyFixedByExpansion",
+      "GioanSimplexFixity.expansionSign",
+      "GioanSimplexFixity.induced",
+      "GioanSimplexFixity.detSign",
+      "GioanSimplexFixity.counterexample",
+      "GioanSimplexFixity.counterRank"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "GioanSimplexFixity.FSign.sum",
+        "details": [
+          "List.sum"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "GioanSimplexFixity.expansionSign",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.AlwaysNeg",
+          "GioanSimplexFixity.Sanity.revLine"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_alwaysNeg",
+        "statement": "GioanSimplexFixity.AlwaysNeg GioanSimplexFixity.Sanity.revLine"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.OnePerCoordinate",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_onePerCoordinate",
+        "statement": "GioanSimplexFixity.OnePerCoordinate { negated := false, factors := [GioanSimplexFixity.Sanity.lineDiff] }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Satisfies",
+          "GioanSimplexFixity.counterexample"
+        ],
+        "name": "GioanSimplexFixity.Sanity.counterexample_alwaysPos_nonvacuous",
+        "statement": "∃ (x : Fin (4 + 1) → Fin 4 → ℝ) (_ : GioanSimplexFixity.Satisfies GioanSimplexFixity.counterexample x), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.pointMatrix"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_pointMatrix",
+        "statement": "(GioanSimplexFixity.pointMatrix fun (e : Fin 2) (x : Fin 1) => 1 - ↑↑e).det ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.sum",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_sum_empty",
+        "statement": "GioanSimplexFixity.FSign.sum [] ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.induced",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_induced",
+        "statement": "GioanSimplexFixity.induced GioanSimplexFixity.Sanity.triple 0 0 0 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.detSign",
+          "GioanSimplexFixity.Sanity.triple",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_detSign",
+        "statement": "GioanSimplexFixity.detSign GioanSimplexFixity.Sanity.triple ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.detSign",
+          "GioanSimplexFixity.Sanity.triple",
+          "GioanSimplexFixity.FSign.unknown"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_detSign_unknown",
+        "statement": "GioanSimplexFixity.detSign GioanSimplexFixity.Sanity.triple = GioanSimplexFixity.FSign.unknown"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.AlwaysNeg",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_alwaysNeg",
+        "statement": "¬GioanSimplexFixity.AlwaysNeg GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Diff.left",
+          "GioanSimplexFixity.Diff.right"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_diff",
+        "statement": "¬∃ (t : GioanSimplexFixity.Diff 2 1), t.left = t.right"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.IsLinearConfig",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_isLinearConfig",
+        "statement": "GioanSimplexFixity.IsLinearConfig GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.add",
+          "GioanSimplexFixity.FSign.minus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_add",
+        "statement": "GioanSimplexFixity.FSign.minus.add GioanSimplexFixity.FSign.minus = GioanSimplexFixity.FSign.minus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.Term.sign",
+          "GioanSimplexFixity.Sanity.line",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff",
+          "GioanSimplexFixity.FSign.minus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_term_sign",
+        "statement": "GioanSimplexFixity.Term.sign GioanSimplexFixity.Sanity.line { negated := true, factors := [GioanSimplexFixity.Sanity.lineDiff] } = GioanSimplexFixity.FSign.minus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.counterexample"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_counterexample",
+        "statement": "GioanSimplexFixity.counterexample 3 3 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Diff.left",
+          "GioanSimplexFixity.Diff.right"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_diff",
+        "statement": "∃ (t : GioanSimplexFixity.Diff 2 1), t.left = 1 ∧ t.right = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.expansionSign",
+          "GioanSimplexFixity.Sanity.triple",
+          "GioanSimplexFixity.FSign.unknown"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_expansionSign_unknown",
+        "statement": "∀ (i j : Fin 3), GioanSimplexFixity.expansionSign GioanSimplexFixity.Sanity.triple i j = GioanSimplexFixity.FSign.unknown"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.plus",
+          "GioanSimplexFixity.FSign.minus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_fsign",
+        "statement": "GioanSimplexFixity.FSign.plus ≠ GioanSimplexFixity.FSign.minus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Config",
+          "GioanSimplexFixity.IsLinearConfig",
+          "GioanSimplexFixity.Fixed"
+        ],
+        "name": "GioanSimplexFixity.Sanity.fixed_exists_onePerCoordinate_nonvacuous",
+        "statement": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 1) d) (_ : GioanSimplexFixity.IsLinearConfig C) (_ : GioanSimplexFixity.Fixed C), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.expansionSign",
+          "GioanSimplexFixity.Sanity.triple",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_expansionSign",
+        "statement": "GioanSimplexFixity.expansionSign GioanSimplexFixity.Sanity.triple 1 0 ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.sum",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_sum",
+        "statement": "GioanSimplexFixity.FSign.sum [GioanSimplexFixity.FSign.plus, GioanSimplexFixity.FSign.plus, GioanSimplexFixity.FSign.plus] = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.Term.sign",
+          "GioanSimplexFixity.Sanity.line",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_term_sign",
+        "statement": "GioanSimplexFixity.Term.sign GioanSimplexFixity.Sanity.line { negated := true, factors := [GioanSimplexFixity.Sanity.lineDiff] } ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Term.poly",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_term_poly",
+        "statement": "{ negated := true, factors := [GioanSimplexFixity.Sanity.lineDiff] }.poly ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.AlwaysPos",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_alwaysPos",
+        "statement": "GioanSimplexFixity.AlwaysPos GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.IsLinearConfig"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_isLinearConfig",
+        "statement": "¬GioanSimplexFixity.IsLinearConfig fun (x : Fin 1) (x_1 x_2 : Fin 2) => False"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.counterexample"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_counterexample",
+        "statement": "¬GioanSimplexFixity.counterexample 3 0 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.counterRank"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_counterRank",
+        "statement": "GioanSimplexFixity.counterRank 3 0 = 1 ∧ GioanSimplexFixity.counterRank 3 3 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Fixed",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_fixed",
+        "statement": "¬GioanSimplexFixity.Fixed GioanSimplexFixity.Sanity.triple"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Config"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_config",
+        "statement": "¬∀ (C : GioanSimplexFixity.Config 2 1), C 0 1 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.Diff.sign",
+          "GioanSimplexFixity.Sanity.revLine",
+          "GioanSimplexFixity.Sanity.lineDiff",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_diff_sign",
+        "statement": "GioanSimplexFixity.Diff.sign GioanSimplexFixity.Sanity.revLine GioanSimplexFixity.Sanity.lineDiff ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.unknown",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_fsign",
+        "statement": "¬GioanSimplexFixity.FSign.unknown = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.OnePerCoordinate",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_onePerCoordinate",
+        "statement": "¬GioanSimplexFixity.OnePerCoordinate { negated := false, factors := [] }"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Diff.poly",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_diff_poly",
+        "statement": "GioanSimplexFixity.Sanity.lineDiff.poly ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Config",
+          "GioanSimplexFixity.IsLinearConfig",
+          "GioanSimplexFixity.FormallyFixedByExpansion"
+        ],
+        "name": "GioanSimplexFixity.Sanity.fixed_of_formallyFixedByExpansion_nonvacuous",
+        "statement": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 2) (d + 1)) (_ : GioanSimplexFixity.IsLinearConfig C) (_ : GioanSimplexFixity.FormallyFixedByExpansion C), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.detSign",
+          "GioanSimplexFixity.Sanity.line",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_detSign",
+        "statement": "GioanSimplexFixity.detSign GioanSimplexFixity.Sanity.line = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Diff.poly",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_diff_poly",
+        "statement": "GioanSimplexFixity.Sanity.lineDiff.poly = MvPolynomial.X (1, 0) - MvPolynomial.X (0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FormallyFixedByExpansion",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_formallyFixedByExpansion",
+        "statement": "¬GioanSimplexFixity.FormallyFixedByExpansion GioanSimplexFixity.Sanity.triple"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.IsDetExpression",
+          "GioanSimplexFixity.Term",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_isDetExpression",
+        "statement": "GioanSimplexFixity.IsDetExpression [{ negated := false, factors := [GioanSimplexFixity.Sanity.lineDiff] }]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.Diff.sign",
+          "GioanSimplexFixity.Sanity.line",
+          "GioanSimplexFixity.Sanity.lineDiff",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_diff_sign",
+        "statement": "GioanSimplexFixity.Diff.sign GioanSimplexFixity.Sanity.line GioanSimplexFixity.Sanity.lineDiff = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Term.poly",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Sanity.lineDiff",
+          "GioanSimplexFixity.Diff.poly"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_term_poly",
+        "statement": "{ negated := true, factors := [GioanSimplexFixity.Sanity.lineDiff] }.poly = -GioanSimplexFixity.Sanity.lineDiff.poly"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Config"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_config",
+        "statement": "∃ (C : GioanSimplexFixity.Config 2 1), ∀ (b : Fin 1) (e f : Fin 2), C b e f ↔ e < f"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.expansionSign",
+          "GioanSimplexFixity.Sanity.line",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_expansionSign",
+        "statement": "GioanSimplexFixity.expansionSign GioanSimplexFixity.Sanity.line 1 0 = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.induced",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_induced",
+        "statement": "¬GioanSimplexFixity.induced GioanSimplexFixity.Sanity.triple 0 0 0 1 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.sum",
+          "GioanSimplexFixity.FSign.plus",
+          "GioanSimplexFixity.FSign.minus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_sum",
+        "statement": "GioanSimplexFixity.FSign.sum [GioanSimplexFixity.FSign.plus, GioanSimplexFixity.FSign.minus, GioanSimplexFixity.FSign.plus] ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.add",
+          "GioanSimplexFixity.FSign.plus",
+          "GioanSimplexFixity.FSign.minus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_add",
+        "statement": "GioanSimplexFixity.FSign.plus.add GioanSimplexFixity.FSign.minus ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FormallyFixed",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_formallyFixed",
+        "statement": "GioanSimplexFixity.FormallyFixed GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FormallyFixedByExpansion",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_formallyFixedByExpansion",
+        "statement": "GioanSimplexFixity.FormallyFixedByExpansion GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.pointMatrix"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_pointMatrix",
+        "statement": "(GioanSimplexFixity.pointMatrix fun (e : Fin 2) (x : Fin 1) => ↑↑e).det = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Satisfies",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_satisfies",
+        "statement": "GioanSimplexFixity.Satisfies GioanSimplexFixity.Sanity.line fun (e : Fin 2) (x : Fin 1) => ↑↑e"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Fixed",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_fixed",
+        "statement": "GioanSimplexFixity.Fixed GioanSimplexFixity.Sanity.line"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.counterRank"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_counterRank",
+        "statement": "GioanSimplexFixity.counterRank 1 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FormallyFixed",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_formallyFixed",
+        "statement": "¬GioanSimplexFixity.FormallyFixed GioanSimplexFixity.Sanity.triple"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Config",
+          "GioanSimplexFixity.IsLinearConfig"
+        ],
+        "name": "GioanSimplexFixity.Sanity.fixed_iff_formallyFixed_nonvacuous",
+        "statement": "∃ (d : ℕ) (C : GioanSimplexFixity.Config (d + 1) d) (_ : GioanSimplexFixity.IsLinearConfig C), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.mul",
+          "GioanSimplexFixity.FSign.minus",
+          "GioanSimplexFixity.FSign.plus"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_mul",
+        "statement": "GioanSimplexFixity.FSign.minus.mul GioanSimplexFixity.FSign.minus = GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.IsDetExpression",
+          "GioanSimplexFixity.Term"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_isDetExpression",
+        "statement": "¬GioanSimplexFixity.IsDetExpression []"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Fixed"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_fixed_dimension_zero",
+        "statement": "∀ (C : GioanSimplexFixity.Config 1 0), GioanSimplexFixity.Fixed C"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Satisfies",
+          "GioanSimplexFixity.Sanity.line"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_satisfies",
+        "statement": "¬GioanSimplexFixity.Satisfies GioanSimplexFixity.Sanity.line fun (x : Fin 2) (x_1 : Fin 1) => 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GioanSimplexFixity.Diff",
+          "GioanSimplexFixity.Term.factors",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Sanity.lineDiff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_pos_term",
+        "statement": "{ negated := true, factors := [GioanSimplexFixity.Sanity.lineDiff] }.factors.length = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.AlwaysPos",
+          "GioanSimplexFixity.Sanity.triple"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_alwaysPos",
+        "statement": "¬GioanSimplexFixity.AlwaysPos GioanSimplexFixity.Sanity.triple"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.Term",
+          "GioanSimplexFixity.Term.mk",
+          "GioanSimplexFixity.Diff"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_term",
+        "statement": "{ negated := true, factors := [] } ≠ { negated := false, factors := [] }"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GioanSimplexFixity.FSign",
+          "GioanSimplexFixity.FSign.mul",
+          "GioanSimplexFixity.FSign.plus",
+          "GioanSimplexFixity.FSign.unknown"
+        ],
+        "name": "GioanSimplexFixity.Sanity.sanity_neg_mul",
+        "statement": "GioanSimplexFixity.FSign.plus.mul GioanSimplexFixity.FSign.unknown ≠ GioanSimplexFixity.FSign.plus"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GioanSimplexFixity.Sanity.det_eq_sum_expansion_nonvacuous",
+        "statement": "∃ (R : Type) (x : CommRing R) (d : ℕ) (x : Fin (d + 2) → Fin (d + 1) → R) (i : Fin (d + 2)) (j : Fin (d + 2)) (_ : i ≠ j), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "GioanSimplexFixity.Sanity.sanity_pos_add",
+        "GioanSimplexFixity.Sanity.sanity_pos_alwaysNeg",
+        "GioanSimplexFixity.Sanity.sanity_pos_alwaysPos",
+        "GioanSimplexFixity.Sanity.sanity_pos_counterRank",
+        "GioanSimplexFixity.Sanity.sanity_pos_counterexample",
+        "GioanSimplexFixity.Sanity.sanity_pos_detSign",
+        "GioanSimplexFixity.Sanity.sanity_pos_detSign_unknown",
+        "GioanSimplexFixity.Sanity.sanity_pos_diff",
+        "GioanSimplexFixity.Sanity.sanity_pos_diff_poly",
+        "GioanSimplexFixity.Sanity.sanity_pos_diff_sign",
+        "GioanSimplexFixity.Sanity.sanity_pos_expansionSign",
+        "GioanSimplexFixity.Sanity.sanity_pos_expansionSign_unknown",
+        "GioanSimplexFixity.Sanity.sanity_pos_fixed",
+        "GioanSimplexFixity.Sanity.sanity_pos_fixed_dimension_zero",
+        "GioanSimplexFixity.Sanity.sanity_pos_formallyFixed",
+        "GioanSimplexFixity.Sanity.sanity_pos_formallyFixedByExpansion",
+        "GioanSimplexFixity.Sanity.sanity_pos_induced",
+        "GioanSimplexFixity.Sanity.sanity_pos_isDetExpression",
+        "GioanSimplexFixity.Sanity.sanity_pos_isLinearConfig",
+        "GioanSimplexFixity.Sanity.sanity_pos_mul",
+        "GioanSimplexFixity.Sanity.sanity_pos_onePerCoordinate",
+        "GioanSimplexFixity.Sanity.sanity_pos_pointMatrix",
+        "GioanSimplexFixity.Sanity.sanity_pos_satisfies",
+        "GioanSimplexFixity.Sanity.sanity_pos_sum",
+        "GioanSimplexFixity.Sanity.sanity_pos_term",
+        "GioanSimplexFixity.Sanity.sanity_pos_term_poly",
+        "GioanSimplexFixity.Sanity.sanity_pos_term_sign"
+      ],
+      "negative": [
+        "GioanSimplexFixity.Sanity.sanity_neg_add",
+        "GioanSimplexFixity.Sanity.sanity_neg_alwaysNeg",
+        "GioanSimplexFixity.Sanity.sanity_neg_alwaysPos",
+        "GioanSimplexFixity.Sanity.sanity_neg_counterRank",
+        "GioanSimplexFixity.Sanity.sanity_neg_counterexample",
+        "GioanSimplexFixity.Sanity.sanity_neg_detSign",
+        "GioanSimplexFixity.Sanity.sanity_neg_diff",
+        "GioanSimplexFixity.Sanity.sanity_neg_diff_poly",
+        "GioanSimplexFixity.Sanity.sanity_neg_diff_sign",
+        "GioanSimplexFixity.Sanity.sanity_neg_expansionSign",
+        "GioanSimplexFixity.Sanity.sanity_neg_fixed",
+        "GioanSimplexFixity.Sanity.sanity_neg_formallyFixed",
+        "GioanSimplexFixity.Sanity.sanity_neg_formallyFixedByExpansion",
+        "GioanSimplexFixity.Sanity.sanity_neg_induced",
+        "GioanSimplexFixity.Sanity.sanity_neg_isDetExpression",
+        "GioanSimplexFixity.Sanity.sanity_neg_isLinearConfig",
+        "GioanSimplexFixity.Sanity.sanity_neg_mul",
+        "GioanSimplexFixity.Sanity.sanity_neg_onePerCoordinate",
+        "GioanSimplexFixity.Sanity.sanity_neg_pointMatrix",
+        "GioanSimplexFixity.Sanity.sanity_neg_satisfies",
+        "GioanSimplexFixity.Sanity.sanity_neg_sum",
+        "GioanSimplexFixity.Sanity.sanity_neg_sum_empty",
+        "GioanSimplexFixity.Sanity.sanity_neg_term",
+        "GioanSimplexFixity.Sanity.sanity_neg_term_poly",
+        "GioanSimplexFixity.Sanity.sanity_neg_term_sign"
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schema_version": 2,
+  "discipline": "tcs",
+  "target": "GioanSimplexFixity",
+  "sources_sha256": "58e0b4f5cdf11e19cb48c3a70b5e66b66795db8e2d1aafc2e3ea7cd607ed06ed",
+  "external_hypotheses": [],
+  "open_problems": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "lean_theorem": "GioanSimplexFixity.fixed_exists_onePerCoordinate",
+      "informal_statement": "For every `d ≥ 0` and every fixed linear ordering configuration `C` of `d + 1` points in dimension `d`, the polynomial `det M` equals a finite sum of terms `±(product of same-coordinate differences)` in which every term has exactly one difference for each coordinate, listed in the order of the coordinates, and for which the formal sum of the formal signs of the terms is definite.",
+      "lean_statement_sha256": "24783dfdd2b3e3990e80b98c0accbd4e0e7533cef4246e2348fbb5f7a6e1f4aa",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GioanSimplexFixity.Sanity.fixed_exists_onePerCoordinate_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "lean_theorem": "GioanSimplexFixity.fixed_iff_formallyFixed",
+      "informal_statement": "Conjecture 1 holds in every dimension: for every `d ≥ 0`, a linear ordering configuration of `d + 1` points in dimension `d` is fixed if and only if it is formally fixed.",
+      "lean_statement_sha256": "9e5fc092af3fe91b465b0c8dd7a429174113ebfc59e982345519c7df38b1d2d1",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GioanSimplexFixity.Sanity.fixed_iff_formallyFixed_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C3",
+      "is_main": false,
+      "lean_theorem": "GioanSimplexFixity.det_eq_sum_expansion",
+      "informal_statement": "Over every commutative ring, for `d + 2` points in dimension `d + 1` and points `i ≠ j`, `det M(x) = ∑_k (-1)^(i+k+1) (x(i, k) - x(j, k)) det M_{i,k}(x)`, where `k` runs over the `d + 1` coordinates and `M_{i,k}(x)` is the matrix of the points obtained by deleting the point `i` and the coordinate `k`.",
+      "lean_statement_sha256": "c4f35b976ae4da42c8251eb3e1f030c318e343dae4ce622720cd788d6765ae95",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GioanSimplexFixity.Sanity.det_eq_sum_expansion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C4",
+      "is_main": false,
+      "lean_theorem": "GioanSimplexFixity.fixed_of_formallyFixedByExpansion",
+      "informal_statement": "Observation 2 of the source: in every dimension at least one, a linear ordering configuration that is formally fixed by expansion is fixed.",
+      "lean_statement_sha256": "86b1f21232972bb6c98b662654f77cb362982240f7b097cbe5351c56addc1720",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GioanSimplexFixity.Sanity.fixed_of_formallyFixedByExpansion_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C5",
+      "is_main": false,
+      "lean_theorem": "GioanSimplexFixity.counterexample_isLinear",
+      "informal_statement": "Each of the four coordinate relations of the counterexample is a strict total order on its five points.",
+      "lean_statement_sha256": "5c87a9317889a3136b125973635e4fcb7c0078f024224d2862c6a9c3a24e2f8d",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C6",
+      "is_main": true,
+      "lean_theorem": "GioanSimplexFixity.counterexample_alwaysPos",
+      "informal_statement": "Every choice of five real points in dimension four satisfying the counterexample has `det M(x) > 0`.",
+      "lean_statement_sha256": "9a9fd561949d0931ddfa14b3fcdcb26e316603822b873260bfb16f95c8671d39",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GioanSimplexFixity.Sanity.counterexample_alwaysPos_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C7",
+      "is_main": true,
+      "lean_theorem": "GioanSimplexFixity.counterexample_not_formallyFixedByExpansion",
+      "informal_statement": "The counterexample is not formally fixed by expansion.",
+      "lean_statement_sha256": "b6219fdfc453ca0d121b53fe0c63c0bc6e0a0680a73b80709143553b4b52e737",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C8",
+      "is_main": true,
+      "lean_theorem": "GioanSimplexFixity.not_conjecture_2",
+      "informal_statement": "Conjecture 2 is false: it is not the case that in every dimension at least one, every linear ordering configuration is fixed if and only if it is formally fixed by expansion.",
+      "lean_statement_sha256": "638228364da99529fff0a054869e9d67fb512c3be132d376ebb6f03e467c1c99",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "GioanSimplexFixity.Diff.poly",
+      "justification": "The codomain is MvPolynomial (Fin n × Fin d) ℤ. The two X terms are polynomials, so the right variable has coefficient −1. Natural indices only label variables.",
+      "blocking": false
+    },
+    {
+      "kind": "shadows_library_name",
+      "declaration": "GioanSimplexFixity.FSign.sum",
+      "justification": "The qualified operation FSign.sum has equations [] ↦ unknown, [s] ↦ s and a longer list ↦ head.add (sum tail). Unknown is absorbing, so using it as a fold seed would break singletons. IsDetExpression instead uses List.sum with polynomial zero.",
+      "blocking": false
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "GioanSimplexFixity.det_eq_sum_expansion",
+      "justification": "Both x i k and x j k lie in R with CommRing R. Their subtraction and the coefficient −1 are ring operations. The natural arithmetic is confined to dimensions, indices and the exponent. For i = 0, j = 1 on integer values 0,1 the difference is −1 and the cofactor restores +1.",
+      "blocking": false
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "GioanSimplexFixity.expansionSign",
+      "justification": "The typed packet takes the remainder of the sum of the two natural index values modulo 2. Odd i+k gives plus since row k+1 makes i+k+1 even. Even i+k gives minus. No addition wraps in Fin and no ring element is reduced.",
+      "blocking": false
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "GioanSimplexFixity.FSign",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Plus and minus encode strict signs. Unknown records failure to certify either sign and makes no assertion of numerical zero."
+    },
+    {
+      "decl": "GioanSimplexFixity.Term.sign",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The right fold multiplies every factor sign by the sign selected by the negation bit. With no factors it returns that sign alone."
+    },
+    {
+      "decl": "GioanSimplexFixity.Term",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A Boolean and a finite list represent signed products of any length, including repeated differences and coordinates. Repetition of whole terms expresses integer multiplicities."
+    },
+    {
+      "decl": "GioanSimplexFixity.Diff",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A single coordinate and two distinct ordered labels give exactly the differences with known sign in a linear order. A self-difference is identically zero and cannot supply a definite factor."
+    },
+    {
+      "decl": "GioanSimplexFixity.Diff.sign",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Right before left makes left minus right positive. Distinctness and strict totality force the opposite comparison in the other branch. The fallback would be unsound for incomparable labels outside this domain."
+    },
+    {
+      "decl": "GioanSimplexFixity.Config",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A relation per coordinate represents every ordering family after finite labelling. The carrier also admits invalid data. IsLinearConfig supplies the order laws separately."
+    },
+    {
+      "decl": "GioanSimplexFixity.FSign.mul",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Equal definite signs give plus, opposite signs give minus, and either unknown factor gives unknown."
+    },
+    {
+      "decl": "GioanSimplexFixity.FSign.sum",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The empty list gives unknown. A singleton keeps its sign. Induction using add gives definiteness precisely for a nonempty list of identical definite signs."
+    },
+    {
+      "decl": "GioanSimplexFixity.FSign.add",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Only two plus signs or two minus signs give a definite result. Mixed signs and every pair involving unknown stay unresolved."
+    },
+    {
+      "decl": "GioanSimplexFixity.OnePerCoordinate",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, C1, ordered product normal form for §3.2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Equality of the coordinate list with finRange d fixes length, coverage, multiplicity and increasing order, including the empty list at d = 0. This is the extra property claimed in C1 and is absent from C2."
+    },
+    {
+      "decl": "GioanSimplexFixity.IsDetExpression",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Ordinary polynomial addition counts every occurrence. Equality to the generic determinant in ℤ[X] expresses the identity before specialization. The variables are distinct for all label-coordinate pairs."
+    },
+    {
+      "decl": "GioanSimplexFixity.pointMatrix",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Column e has 1 first, then x(e,b) at row b+1. This retains the orientation convention even at d = 0 with matrix [1]. The ring parameter includes real and polynomial entries."
+    },
+    {
+      "decl": "GioanSimplexFixity.Term.poly",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The coefficient is −1 exactly when negated. The ordinary product includes every occurrence, with value 1 on no factors before applying the coefficient."
+    },
+    {
+      "decl": "GioanSimplexFixity.Diff.poly",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two indeterminates use the same coordinate and distinct labels in left-minus-right order. Integer polynomial subtraction retains negative coefficients."
+    },
+    {
+      "decl": "GioanSimplexFixity.Fixed",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The disjunction is outside both universal predicates, so one strict orientation must hold across all realizations. Every linear family has a realization by ranks."
+    },
+    {
+      "decl": "GioanSimplexFixity.AlwaysNeg",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every satisfying real array must give determinant strictly below zero. No singular realization is exempt."
+    },
+    {
+      "decl": "GioanSimplexFixity.Satisfies",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "All prescribed comparisons imply strict real inequalities. On a total order trichotomy forces the converse and excludes ties between distinct labels. All real gaps are allowed."
+    },
+    {
+      "decl": "GioanSimplexFixity.AlwaysPos",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every satisfying real array must give determinant strictly above zero. No fixed spacing or prior affine nondegeneracy is assumed."
+    },
+    {
+      "decl": "GioanSimplexFixity.IsLinearConfig",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §2.1 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "IsStrictTotalOrder requires irreflexivity, transitivity and trichotomy for each coordinate. All combinations of such orders are permitted."
+    },
+    {
+      "decl": "GioanSimplexFixity.FormallyFixed",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.2 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "One list must simultaneously represent the polynomial and give a definite sum of term signs. There is no length bound, prescribed expansion, or OnePerCoordinate premise. Definite nested sums and products can be distributed while preserving agreement of signs."
+    },
+    {
+      "decl": "GioanSimplexFixity.FormallyFixedByExpansion",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.3 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The existential ranges over every ordered pair of distinct labels in positive dimension and requires a definite expansion for at least one pair. It imposes no adjacency or extremality test."
+    },
+    {
+      "decl": "GioanSimplexFixity.expansionSign",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.3 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For every coordinate k the coefficient sign, the sign of x(i,k) − x(j,k) and the actual induced determinant sign are multiplied. The caller excludes i = j. The helper alone also accepts equal indices, where its comparison branch has no geometric meaning."
+    },
+    {
+      "decl": "GioanSimplexFixity.induced",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.3 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The increasing embeddings skip k among coordinates and i among labels on both sides of the relation. They preserve minor order and strict totality without introducing a permutation sign."
+    },
+    {
+      "decl": "GioanSimplexFixity.detSign",
+      "discipline": "tcs",
+      "canonical_reference": "Gioan, Sol and Subsol, arXiv:1602.01641v1 §3.3 as summarized in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two global strict real sign tests implement actual fixity without requiring a recursive certificate. Impossible raw relations could satisfy both tests, but induced linear orders are realizable so branch priority is immaterial."
+    },
+    {
+      "decl": "GioanSimplexFixity.counterexample",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, The counterexample, with the linear orders of §2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Strict rank comparison gives exactly ABCDE, ACEDB, ADEBC, DACBE. It prescribes orders while leaving all compatible real coordinates free."
+    },
+    {
+      "decl": "GioanSimplexFixity.counterRank",
+      "discipline": "tcs",
+      "canonical_reference": "The informal claim ledger, The counterexample, with the linear orders of §2.1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "In label order A through E the four rank rows are 01234, 04132, 03412, 13204. Each is a permutation. Sorting by rank recovers the stated orders."
+    }
+  ]
+}
