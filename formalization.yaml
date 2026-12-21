@@ -32,8 +32,8 @@ sources:
     id: "arxiv:1602.01641"
     type: paper
     location: "https://arxiv.org/abs/1602.01641"
-    relationship: background
-    note: "Open-access preprint arXiv:1602.01641v1 (4 February 2016), read in full text; Section 2.1 defines configurations and fixity, Section 3.2 states Conjecture 1, and Section 3.3 states Observation 2 and Conjecture 2. Kevin Sol's 2013 Ph.D. dissertation (Une approche combinatoire novatrice fondée sur les matroïdes orientés pour la caractérisation de la morphologie 3D des structures anatomiques, Université Montpellier 2 / LIRMM, HAL tel-01375728) was checked via HAL API metadata only because direct PDF download on the HAL server is disallowed by robots.txt."
+    relationship: formalizes
+    note: "Open-access preprint arXiv:1602.01641v1 (4 February 2016), read in full text; compared theorem fixed_of_formallyFixedByExpansion formalizes Observation 2 (Section 3.3), and the preprint also defines configurations and fixity (Section 2.1) and poses Conjectures 1 (Section 3.2) and 2 (Section 3.3) addressed by the companion paper. Kevin Sol's 2013 Ph.D. dissertation (Une approche combinatoire novatrice fondée sur les matroïdes orientés pour la caractérisation de la morphologie 3D des structures anatomiques, Université Montpellier 2 / LIRMM, HAL tel-01375728) was checked via HAL API metadata only because direct PDF download on the HAL server is disallowed by robots.txt."
   - title: "Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices"
     authors:
       - "Emeric Gioan"
