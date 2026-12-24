@@ -49,30 +49,6 @@
       "reader_sha256": "965e3c157115eb3e328330df568bc433984a12c9060a3bf93fd1f53aba6adf5b",
       "reader_lines": 118,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "seat-receipts/auditor-20261218T134132Z.json",
-      "source_sha256": "4935958a3d8542065618e02ad34f6dc9ee3b163edd777ff3be74491b636f47cf",
-      "source_lines": 36,
-      "reader_sha256": "3fd1bce6beac21f37a47a5ca0223c225f4a09352c377b66c320c9fb73e7493cb",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
-    },
-    {
-      "path": "seat-receipts/auditor-20261218T175109Z.json",
-      "source_sha256": "08eee043aeb64cb29c3bd6b7d63121eebf1e41774ba7f0fc47b337c240381d1f",
-      "source_lines": 36,
-      "reader_sha256": "0c90328c8e495df94a484a9c690034ef1918235313142ab93ef7adeaa4619c5b",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
-    },
-    {
-      "path": "seat-receipts/backtranslation-20261218T131504Z.json",
-      "source_sha256": "e1e7e97de125c0fd081fb3b32200c7a2ecae8893ae0af4919825496e37398f78",
-      "source_lines": 36,
-      "reader_sha256": "13700873aa98c724bd10b8782c12eb18a7bb6a6d93fefe524ae072be26e37330",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; relative paths normalized"
     }
   ]
 }
