@@ -1,0 +1,684 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "c5_256_cuts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_all_nonneg",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_counts_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_rank_det_eq_term_sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_unique_three_cut",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_lean_witness_cut_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_A_cuts_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_A_dets_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_A_5pt_ext_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_B_cuts_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_B_dets_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_B_5pt_ext_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_C_cuts_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_C_dets_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_C_5pt_ext_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_D_cuts_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_D_dets_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_D_5pt_ext_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_E_cuts_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_E_dets_opposite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_E_5pt_ext_pos",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c5_every_pt_has_nonfixed_minor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_census",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_census",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_classes_5097",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_fixed_36",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_cex_all_blocked_by_vertex_minor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_exp_allfixed_vertex_split",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_c5_in_counterexamples",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_lemma3_exceptions_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_cex_all_maxd_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_exp_maxd_split",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n5_c5_unique_minimal_cex",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "cex_excess",
+      "note": "input_param: Gap amplification parameter for induced 4x4 witness realizations",
+      "raw": "100"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "cex_excess": {
+      "auxiliary": false,
+      "key": "cex_excess",
+      "note": "input_param: Gap amplification parameter for induced 4x4 witness realizations",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "cex_fixed_minors": {
+      "auxiliary": false,
+      "key": "cex_fixed_minors",
+      "note": "Fixed induced 4-point 3D subconfigurations of C5 (out of 20)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "cex_max_coeff": {
+      "auxiliary": false,
+      "key": "cex_max_coeff",
+      "note": "Maximum gap coefficient D(k) in C5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "cex_neg_cuts": {
+      "auxiliary": false,
+      "key": "cex_neg_cuts",
+      "note": "Number of negative gap coefficients in C5",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cex_nonfixed_minors": {
+      "auxiliary": false,
+      "key": "cex_nonfixed_minors",
+      "note": "Non-fixed induced 4-point 3D subconfigurations of C5 (out of 20)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "cex_one_cuts": {
+      "auxiliary": false,
+      "key": "cex_one_cuts",
+      "note": "Number of unit gap coefficients D(k) = 1 in C5",
+      "ratio": null,
+      "raw": "133",
+      "tex": "133",
+      "word": "one hundred thirty-three"
+    },
+    "cex_ordered_pairs": {
+      "auxiliary": false,
+      "key": "cex_ordered_pairs",
+      "note": "Number of distinct ordered column pairs (i, j) for n = 5",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "cex_pos_cuts": {
+      "auxiliary": false,
+      "key": "cex_pos_cuts",
+      "note": "Number of strictly positive gap coefficients in C5",
+      "ratio": null,
+      "raw": "151",
+      "tex": "151",
+      "word": "one hundred fifty-one"
+    },
+    "cex_rank_det": {
+      "auxiliary": false,
+      "key": "cex_rank_det",
+      "note": "Determinant of C5 at standard 0..4 rank realization",
+      "ratio": null,
+      "raw": "170",
+      "tex": "170",
+      "word": "one hundred seventy"
+    },
+    "cex_term_sum": {
+      "auxiliary": false,
+      "key": "cex_term_sum",
+      "note": "Total multiplicity sum of positive monomials = det at unit gaps",
+      "ratio": null,
+      "raw": "170",
+      "tex": "170",
+      "word": "one hundred seventy"
+    },
+    "cex_three_cuts": {
+      "auxiliary": false,
+      "key": "cex_three_cuts",
+      "note": "Number of gap coefficients D(k) = 3 in C5",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "cex_total_cuts": {
+      "auxiliary": false,
+      "key": "cex_total_cuts",
+      "note": "Total 4^4 gap-cut tuples for C5",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "cex_two_cuts": {
+      "auxiliary": false,
+      "key": "cex_two_cuts",
+      "note": "Number of gap coefficients D(k) = 2 in C5",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "cex_witness_count": {
+      "auxiliary": false,
+      "key": "cex_witness_count",
+      "note": "Number of explicit induced 4x4 determinant sign witnesses (2 per point)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "cex_zero_cuts": {
+      "auxiliary": false,
+      "key": "cex_zero_cuts",
+      "note": "Number of zero gap coefficients D(k) in C5",
+      "ratio": null,
+      "raw": "105",
+      "tex": "105",
+      "word": "one hundred five"
+    },
+    "det_A_neg": {
+      "auxiliary": false,
+      "key": "det_A_neg",
+      "note": "Induced 4x4 negative witness determinant deleting (A, b_4)",
+      "ratio": null,
+      "raw": "-1029892",
+      "tex": "-1{,}029{,}892",
+      "word": null
+    },
+    "det_A_pos": {
+      "auxiliary": false,
+      "key": "det_A_pos",
+      "note": "Induced 4x4 positive witness determinant deleting (A, b_4)",
+      "ratio": null,
+      "raw": "1051008",
+      "tex": "1{,}051{,}008",
+      "word": null
+    },
+    "det_B_neg": {
+      "auxiliary": false,
+      "key": "det_B_neg",
+      "note": "Induced 4x4 negative witness determinant deleting (B, b_3)",
+      "ratio": null,
+      "raw": "-1061004",
+      "tex": "-1{,}061{,}004",
+      "word": null
+    },
+    "det_B_pos": {
+      "auxiliary": false,
+      "key": "det_B_pos",
+      "note": "Induced 4x4 positive witness determinant deleting (B, b_3)",
+      "ratio": null,
+      "raw": "1050496",
+      "tex": "1{,}050{,}496",
+      "word": null
+    },
+    "det_C_neg": {
+      "auxiliary": false,
+      "key": "det_C_neg",
+      "note": "Induced 4x4 negative witness determinant deleting (C, b_1)",
+      "ratio": null,
+      "raw": "-1050700",
+      "tex": "-1{,}050{,}700",
+      "word": null
+    },
+    "det_C_pos": {
+      "auxiliary": false,
+      "key": "det_C_pos",
+      "note": "Induced 4x4 positive witness determinant deleting (C, b_1)",
+      "ratio": null,
+      "raw": "1060800",
+      "tex": "1{,}060{,}800",
+      "word": null
+    },
+    "det_D_neg": {
+      "auxiliary": false,
+      "key": "det_D_neg",
+      "note": "Induced 4x4 negative witness determinant deleting (D, b_1)",
+      "ratio": null,
+      "raw": "-1019388",
+      "tex": "-1{,}019{,}388",
+      "word": null
+    },
+    "det_D_pos": {
+      "auxiliary": false,
+      "key": "det_D_pos",
+      "note": "Induced 4x4 positive witness determinant deleting (D, b_1)",
+      "ratio": null,
+      "raw": "1051212",
+      "tex": "1{,}051{,}212",
+      "word": null
+    },
+    "det_E_neg": {
+      "auxiliary": false,
+      "key": "det_E_neg",
+      "note": "Induced 4x4 negative witness determinant deleting (E, b_2)",
+      "ratio": null,
+      "raw": "-1061308",
+      "tex": "-1{,}061{,}308",
+      "word": null
+    },
+    "det_E_pos": {
+      "auxiliary": false,
+      "key": "det_E_pos",
+      "note": "Induced 4x4 positive witness determinant deleting (E, b_2)",
+      "ratio": null,
+      "raw": "1050192",
+      "tex": "1{,}050{,}192",
+      "word": null
+    },
+    "n4_cex": {
+      "auxiliary": false,
+      "key": "n4_cex",
+      "note": "Conjecture 2 counterexamples at n = 4",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "n4_classes": {
+      "auxiliary": false,
+      "key": "n4_classes",
+      "note": "Equivalence classes at n = 4 (d = 3), OEIS A201973",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "n4_exp_fixed": {
+      "auxiliary": false,
+      "key": "n4_exp_fixed",
+      "note": "Expansion-fixed equivalence classes at n = 4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "n4_fixed": {
+      "auxiliary": false,
+      "key": "n4_fixed",
+      "note": "Fixed equivalence classes at n = 4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "n5_c5_unique_minimal_count": {
+      "auxiliary": false,
+      "key": "n5_c5_unique_minimal_count",
+      "note": "Number of counterexample classes attaining the simultaneous minimum (151 nonzero cuts, sum 170, 10 fixed minors)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "n5_cex": {
+      "auxiliary": false,
+      "key": "n5_cex",
+      "note": "Conjecture 2 counterexample equivalence classes at n = 5",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "n5_cex_fixmin_max": {
+      "auxiliary": false,
+      "key": "n5_cex_fixmin_max",
+      "note": "Maximum count of fixed induced 3D minors (out of 20) among counterexample n = 5 classes",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "n5_cex_fixmin_min": {
+      "auxiliary": false,
+      "key": "n5_cex_fixmin_min",
+      "note": "Minimum count of fixed induced 3D minors (out of 20) among counterexample n = 5 classes (attained uniquely by C5)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "n5_cex_maxd_3": {
+      "auxiliary": false,
+      "key": "n5_cex_maxd_3",
+      "note": "Counterexample n = 5 classes with max |D(k)| = 3 (all 17)",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "n5_cex_no_fixed_vertex": {
+      "auxiliary": false,
+      "key": "n5_cex_no_fixed_vertex",
+      "note": "Conjecture 2 counterexamples at n = 5 having zero vertices with all 4 induced 3D subconfigurations fixed",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "n5_cex_pos_max": {
+      "auxiliary": false,
+      "key": "n5_cex_pos_max",
+      "note": "Maximum nonzero cut count among the 17 counterexample n = 5 classes",
+      "ratio": null,
+      "raw": "181",
+      "tex": "181",
+      "word": "one hundred eighty-one"
+    },
+    "n5_cex_pos_min": {
+      "auxiliary": false,
+      "key": "n5_cex_pos_min",
+      "note": "Minimum nonzero cut count among the 17 counterexample n = 5 classes (attained uniquely by C5)",
+      "ratio": null,
+      "raw": "151",
+      "tex": "151",
+      "word": "one hundred fifty-one"
+    },
+    "n5_cex_sum_max": {
+      "auxiliary": false,
+      "key": "n5_cex_sum_max",
+      "note": "Maximum cumulative cut-coefficient sum among counterexample n = 5 classes",
+      "ratio": null,
+      "raw": "210",
+      "tex": "210",
+      "word": "two hundred ten"
+    },
+    "n5_cex_sum_min": {
+      "auxiliary": false,
+      "key": "n5_cex_sum_min",
+      "note": "Minimum cumulative cut-coefficient sum among counterexample n = 5 classes",
+      "ratio": null,
+      "raw": "170",
+      "tex": "170",
+      "word": "one hundred seventy"
+    },
+    "n5_classes": {
+      "auxiliary": false,
+      "key": "n5_classes",
+      "note": "Equivalence classes at n = 5 (d = 4), OEIS A201973",
+      "ratio": null,
+      "raw": "5097",
+      "tex": "5097",
+      "word": "five thousand ninety-seven"
+    },
+    "n5_exp_fixed": {
+      "auxiliary": false,
+      "key": "n5_exp_fixed",
+      "note": "Expansion-fixed equivalence classes at n = 5",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "n5_exp_fixmin_max": {
+      "auxiliary": false,
+      "key": "n5_exp_fixmin_max",
+      "note": "Maximum count of fixed induced 3D minors (out of 20) among expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "n5_exp_fixmin_min": {
+      "auxiliary": false,
+      "key": "n5_exp_fixmin_min",
+      "note": "Minimum count of fixed induced 3D minors (out of 20) among expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "n5_exp_maxd_1": {
+      "auxiliary": false,
+      "key": "n5_exp_maxd_1",
+      "note": "Expansion-fixed n = 5 classes with max |D(k)| = 1",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "n5_exp_maxd_2": {
+      "auxiliary": false,
+      "key": "n5_exp_maxd_2",
+      "note": "Expansion-fixed n = 5 classes with max |D(k)| = 2",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "n5_exp_maxd_3": {
+      "auxiliary": false,
+      "key": "n5_exp_maxd_3",
+      "note": "Expansion-fixed n = 5 classes with max |D(k)| = 3",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "n5_exp_maxd_le2": {
+      "auxiliary": false,
+      "key": "n5_exp_maxd_le2",
+      "note": "Expansion-fixed n = 5 classes with max |D(k)| <= 2",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "n5_exp_one_allfixed_v": {
+      "auxiliary": false,
+      "key": "n5_exp_one_allfixed_v",
+      "note": "Expansion-fixed classes at n = 5 with exactly 1 all-fixed vertex",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "n5_exp_pos_max": {
+      "auxiliary": false,
+      "key": "n5_exp_pos_max",
+      "note": "Maximum nonzero cut count among the 19 expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "181",
+      "tex": "181",
+      "word": "one hundred eighty-one"
+    },
+    "n5_exp_pos_min": {
+      "auxiliary": false,
+      "key": "n5_exp_pos_min",
+      "note": "Minimum nonzero cut count among the 19 expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "125",
+      "tex": "125",
+      "word": "one hundred twenty-five"
+    },
+    "n5_exp_sum_max": {
+      "auxiliary": false,
+      "key": "n5_exp_sum_max",
+      "note": "Maximum cumulative cut-coefficient sum among expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "205",
+      "tex": "205",
+      "word": "two hundred five"
+    },
+    "n5_exp_sum_min": {
+      "auxiliary": false,
+      "key": "n5_exp_sum_min",
+      "note": "Minimum cumulative cut-coefficient sum among expansion-fixed n = 5 classes",
+      "ratio": null,
+      "raw": "125",
+      "tex": "125",
+      "word": "one hundred twenty-five"
+    },
+    "n5_exp_two_allfixed_v": {
+      "auxiliary": false,
+      "key": "n5_exp_two_allfixed_v",
+      "note": "Expansion-fixed classes at n = 5 with exactly 2 all-fixed vertices",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "n5_fixed": {
+      "auxiliary": false,
+      "key": "n5_fixed",
+      "note": "Fixed equivalence classes at n = 5",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "n5_lemma3_exceptions": {
+      "auxiliary": false,
+      "key": "n5_lemma3_exceptions",
+      "note": "Non-fixed equivalence classes at n = 5 escaping Lemma 3 of Gioan-Sol-Subsol",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "n5_total_cut_matrices": {
+      "auxiliary": false,
+      "key": "n5_total_cut_matrices",
+      "note": "Total 5x5 upper-rank indicator matrices across all 5,097 n = 5 classes",
+      "ratio": null,
+      "raw": "1304832",
+      "tex": "1{,}304{,}832",
+      "word": null
+    }
+  }
+}
