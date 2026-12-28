@@ -512,7 +512,7 @@
     "n5_cex_sum_max": {
       "auxiliary": false,
       "key": "n5_cex_sum_max",
-      "note": "Maximum cumulative cut-coefficient sum among counterexample n = 5 classes",
+      "note": "Maximum sum of absolute cut coefficients among counterexample n = 5 classes",
       "ratio": null,
       "raw": "210",
       "tex": "210",
@@ -521,7 +521,7 @@
     "n5_cex_sum_min": {
       "auxiliary": false,
       "key": "n5_cex_sum_min",
-      "note": "Minimum cumulative cut-coefficient sum among counterexample n = 5 classes",
+      "note": "Minimum sum of absolute cut coefficients among counterexample n = 5 classes",
       "ratio": null,
       "raw": "170",
       "tex": "170",
@@ -629,7 +629,7 @@
     "n5_exp_sum_max": {
       "auxiliary": false,
       "key": "n5_exp_sum_max",
-      "note": "Maximum cumulative cut-coefficient sum among expansion-fixed n = 5 classes",
+      "note": "Maximum sum of absolute cut coefficients among expansion-fixed n = 5 classes",
       "ratio": null,
       "raw": "205",
       "tex": "205",
@@ -638,7 +638,7 @@
     "n5_exp_sum_min": {
       "auxiliary": false,
       "key": "n5_exp_sum_min",
-      "note": "Minimum cumulative cut-coefficient sum among expansion-fixed n = 5 classes",
+      "note": "Minimum sum of absolute cut coefficients among expansion-fixed n = 5 classes",
       "ratio": null,
       "raw": "125",
       "tex": "125",
