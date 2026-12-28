@@ -20,7 +20,7 @@ Programs may also serve as cross-checks. A cross-check repeats a result establis
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-28-v5 of the paper.
+These files belong to the edition 2026-12-28-v6 of the paper.
 
 ## Checksums
 
