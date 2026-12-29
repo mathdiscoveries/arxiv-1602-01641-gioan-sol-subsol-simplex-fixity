@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages.",
   "files": [
     {
       "path": ".zenodo.json",
@@ -8,14 +8,6 @@
       "source_lines": 41,
       "reader_sha256": "15cfdb2f1850031d772c4ff2a1aadce31608646d4db3b7168ddd9a6619e548c7",
       "reader_lines": 51,
-      "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "414fa297c7d6234146b8b5cd805cda2b38f1affff88a3becfec522533ad49aa5",
-      "source_lines": 11,
-      "reader_sha256": "9da45f2163f7872d78fb0934d69d8558c4d528852749138411356f014a443f32",
-      "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
     {
@@ -36,15 +28,15 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "232b60fdc4041cfb5b232bfab72751be2f598449e218c55b6bc2a4aaccc52446",
+      "source_sha256": "7edabc4f220a4afbba1d4646e4832b10e280d3e793742801157b0b68d91d6031",
       "source_lines": 41,
-      "reader_sha256": "fec0bc40d035c9e0e0557f0b9f98c67bed2533cb88dce1abc6797c087588a464",
+      "reader_sha256": "59c2095ab052bf6e198e238318596af8e65b4dd6bc63a0c226ee479aa216a9c8",
       "reader_lines": 43,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "fd83e1385db75df3acc6a5c045f63183575723918bb37698a43a551272027934",
+      "source_sha256": "38f6c6b5e2a9888651c28576c8635ecee7fad8de4e614a163d638f4c7df191f1",
       "source_lines": 120,
       "reader_sha256": "965e3c157115eb3e328330df568bc433984a12c9060a3bf93fd1f53aba6adf5b",
       "reader_lines": 118,
