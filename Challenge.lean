@@ -141,15 +141,17 @@ def induced {d : ℕ} (C : Config (d + 2) (d + 1)) (i : Fin (d + 2)) (k : Fin (d
   fun b e f => C (k.succAbove b) (i.succAbove e) (i.succAbove f)
 
 open Classical in
-/-- The actual determinant sign of a configuration, `unknown` when it is not fixed. -/
+/-- Return `plus` if always positive (including vacuous truth), else `minus` if always negative,
+else `unknown`. -/
 noncomputable def detSign {d : ℕ} (C : Config (d + 1) d) : FSign :=
   if AlwaysPos C then .plus else if AlwaysNeg C then .minus else .unknown
 
 open Classical in
-/-- The formal sign of the determinant expansion obtained by subtracting column `j` from column `i`
-and then expanding along column `i`. The summand for coordinate `k` is the formal product of the
-cofactor sign, the sign of the difference of coordinate `k` of the points `i` and `j`, and the
-determinant sign of the configuration induced by deleting `i` and `k`. -/
+/-- For distinct `i` and `j` in a linear configuration, this is the formal sign obtained by
+subtracting column `j` from column `i` and expanding along column `i`. Each term uses the cofactor
+parity, the comparison of `j` with `i` in coordinate `k`, and the determinant sign after deleting
+point `i` and coordinate `k`. The helper also accepts `i = j`, where the comparison branch does
+not represent the sign of the zero difference. -/
 noncomputable def expansionSign {d : ℕ} (C : Config (d + 2) (d + 1)) (i j : Fin (d + 2)) : FSign :=
   FSign.sum (List.ofFn fun k : Fin (d + 1) =>
     ((if (i.val + k.val) % 2 = 1 then FSign.plus else FSign.minus).mul
@@ -167,8 +169,9 @@ def counterRank : Fin 4 → Fin 5 → Fin 5 :=
 def counterexample : Config 5 4 :=
   fun b e f => counterRank b e < counterRank b f
 
-/-- C1 (strong form): every fixed configuration has an expression of the determinant in which each
-term has exactly one factor per coordinate and whose formal sign is definite. -/
+/-- C1 (strong form): every fixed linear ordering configuration has an expression of the
+determinant in which each term has exactly one factor per coordinate and whose formal sign is
+definite. -/
 theorem fixed_exists_onePerCoordinate {d : ℕ} (C : Config (d + 1) d) (hC : IsLinearConfig C)
     (h : Fixed C) :
     ∃ L : List (Term (d + 1) d), IsDetExpression L ∧ (∀ t ∈ L, OnePerCoordinate t) ∧
@@ -181,8 +184,8 @@ theorem fixed_iff_formallyFixed {d : ℕ} (C : Config (d + 1) d) (hC : IsLinearC
     Fixed C ↔ FormallyFixed C := by
   sorry
 
-/-- C3: subtracting column `j` from column `i` and expanding along column `i` writes the
-determinant as a signed sum of differences times induced determinants. -/
+/-- C3: for distinct indices, subtracting column `j` from column `i` and expanding along
+column `i` writes the determinant as a signed sum of differences times induced determinants. -/
 theorem det_eq_sum_expansion {R : Type*} [CommRing R] {d : ℕ}
     (x : Fin (d + 2) → Fin (d + 1) → R) (i j : Fin (d + 2)) (hij : i ≠ j) :
     (pointMatrix x).det = ∑ k : Fin (d + 1), (-1) ^ (i.val + k.val + 1) * (x i k - x j k) *

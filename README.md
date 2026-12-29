@@ -1,6 +1,6 @@
 # Two Conjectures of Gioan, Sol and Subsol on Fixed Simplex Orientations (`GioanSimplexFixity`)
 
-Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`, zero umbrella imports, zero `sorry` outside `Challenge.lean`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) formalization resolving Conjectures 1 and 2 of E. Gioan, K. Sol and G. Subsol, *Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices*, `arXiv:1602.01641v1`, Sections 3.2 and 3.3.
+Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`, no umbrella import of Mathlib, zero `sorry` outside `Challenge.lean`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) formalization resolving Conjectures 1 and 2 of E. Gioan, K. Sol and G. Subsol, *Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices*, `arXiv:1602.01641v1`, Sections 3.2 and 3.3.
 
 ## Result Summary
 
@@ -10,9 +10,9 @@ Take `d + 1` labelled points in dimension `d`, and let `M` be the square matrix 
 - **Conjecture 2 is false.** Being fixed is not equivalent to having a definite formal sign after subtracting one column from another and expanding along the column that changed. The counterexample has five points `A, B, C, D, E` in dimension four, with increasing coordinate orders `ABCDE`, `ACEDB`, `ADEBC`, `DACBE`. Lean certifies its positivity by checking all `256` integer determinants that serve as gap coefficients for nonnegativity and checking one for strict positivity, and rules out every column expansion by checking, for each deleted point, a pair of integer realizations with opposite determinant signs for a chosen induced configuration, which supplies an unknown sign in every expansion along the corresponding column.
 
 All 8 compared declarations in `Challenge.lean` / `Solution.lean` / `comparator.json` are proved unconditionally in `GioanSimplexFixity/Basic.lean`:
-1. `fixed_exists_onePerCoordinate`: a fixed configuration has a determinant expression with one factor per coordinate in each term and a definite formal sign
+1. `fixed_exists_onePerCoordinate`: a fixed linear ordering configuration has a determinant expression with one factor per coordinate in each term and a definite formal sign
 2. `fixed_iff_formallyFixed`: Conjecture 1, in every dimension
-3. `det_eq_sum_expansion`: the column expansion identity, over any commutative ring
+3. `det_eq_sum_expansion`: the column expansion identity for distinct columns over any commutative ring
 4. `fixed_of_formallyFixedByExpansion`: formally fixed by expansion implies fixed (Observation 2 of the source)
 5. `counterexample_isLinear`: the counterexample orders each coordinate strictly and totally
 6. `counterexample_alwaysPos`: every realization of the counterexample has positive determinant
@@ -32,7 +32,7 @@ All 8 compared declarations in `Challenge.lean` / `Solution.lean` / `comparator.
 
 - E. Gioan, K. Sol and G. Subsol, *Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices*, `arXiv:1602.01641v1` (`cs.DM`, `math.CO`, 23 pp., 4 February 2016, read in full; source of both conjectures and of Observation 2).
 - E. Gioan, K. Sol and G. Subsol, *Orientations of Simplices Determined by Orderings on the Coordinates of their Vertices*, *Proc. 23rd Canadian Conference on Computational Geometry (CCCG 2011)*, Toronto, ON, paper 74, 6 pp. (2011, read in full).
-- S. Müller, E. Feliu, G. Regensburger, C. Conradi, A. Shiu, and A. Dickenstein, *Sign Conditions for Injectivity of Generalized Polynomial Maps with Applications to Chemical Reaction Networks and Real Algebraic Geometry*, *Found. Comput. Math.* 16(1) (2016), 69–97 (`https://doi.org/10.1007/s10208-014-9239-3`; preprint `arXiv:1311.5493`, 25 pp., Lemma 2.12 and Theorem 2.13 read directly; paywalled journal version not read; background antecedent for positive-orthant sign conditions on multilinear homogeneous polynomials).
+- S. Müller, E. Feliu, G. Regensburger, C. Conradi, A. Shiu, and A. Dickenstein, *Sign Conditions for Injectivity of Generalized Polynomial Maps with Applications to Chemical Reaction Networks and Real Algebraic Geometry*, *Found. Comput. Math.* 16(1) (2016), 69–97 (`https://doi.org/10.1007/s10208-014-9239-3`; preprint `arXiv:1311.5493`, 25 pp., Lemma 2.12 and Theorem 2.13 read directly; paywalled journal version not read; `cutDet_nonneg` and `cutDet_nonpos` adapt the coefficient argument of Lemma 2.12 to consecutive-gap determinant expansions).
 - K. Sol, OEIS [A201973](https://oeis.org/A201973), number of equivalence classes of linear ordering configurations (contributed December 2011, extended to $n = 6$ in May 2012; entry read directly; associated with Gioan, Sol and Subsol's work).
 - K. Sol, *Une approche combinatoire novatrice fondée sur les matroïdes orientés pour la caractérisation de la morphologie 3D des structures anatomiques*, Ph.D. dissertation, Université Montpellier 2 / LIRMM (2013, HAL `tel-01375728`; bibliographic metadata checked via HAL API only because direct PDF download is disallowed by `robots.txt`).
 

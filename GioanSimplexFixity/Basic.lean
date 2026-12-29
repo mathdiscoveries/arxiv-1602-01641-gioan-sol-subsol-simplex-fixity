@@ -568,8 +568,9 @@ private lemma cutTerm_sign {d : ℕ} {C : Config (d + 1) d} {r : Fin d → Fin (
 
 /-! ### Conjecture 1 -/
 
-/-- C1 (strong form): every fixed configuration has an expression of the determinant in which each
-term has exactly one factor per coordinate and whose formal sign is definite. -/
+/-- C1 (strong form): every fixed linear ordering configuration has an expression of the
+determinant in which each term has exactly one factor per coordinate and whose formal sign is
+definite. -/
 theorem fixed_exists_onePerCoordinate {d : ℕ} (C : Config (d + 1) d) (hC : IsLinearConfig C)
     (h : Fixed C) :
     ∃ L : List (Term (d + 1) d), IsDetExpression L ∧ (∀ t ∈ L, OnePerCoordinate t) ∧
@@ -625,8 +626,8 @@ theorem fixed_iff_formallyFixed {d : ℕ} (C : Config (d + 1) d) (hC : IsLinearC
 
 /-! ### The column expansion -/
 
-/-- C3: subtracting column `j` from column `i` and expanding along column `i` writes the
-determinant as a signed sum of differences times induced determinants. -/
+/-- C3: for distinct indices, subtracting column `j` from column `i` and expanding along
+column `i` writes the determinant as a signed sum of differences times induced determinants. -/
 theorem det_eq_sum_expansion {R : Type*} [CommRing R] {d : ℕ}
     (x : Fin (d + 2) → Fin (d + 1) → R) (i j : Fin (d + 2)) (hij : i ≠ j) :
     (pointMatrix x).det = ∑ k : Fin (d + 1), (-1) ^ (i.val + k.val + 1) * (x i k - x j k) *

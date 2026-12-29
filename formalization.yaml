@@ -63,13 +63,13 @@ sources:
     id: "https://doi.org/10.1007/s10208-014-9239-3"
     type: paper
     location: "Foundations of Computational Mathematics 16(1) (2016), 69-97; preprint arXiv:1311.5493 (25 pp.)"
-    relationship: background
-    note: "Lemma 2.12 and Theorem 2.13 read directly in open-access preprint arXiv:1311.5493 (pp. 11-13; paywalled journal version not read). Lemma 2.12 proves the general positive-orthant sign criterion for nonzero homogeneous polynomials of degree at most one in each variable; the present Lean library proves the self-contained specialization to consecutive-gap determinant expansions directly."
+    relationship: adapts
+    note: "Lemma 2.12 and Theorem 2.13 read directly in open-access preprint arXiv:1311.5493 (pp. 11-13; paywalled journal version not read). In Basic.lean, cutDet_nonneg and cutDet_nonpos adapt the coefficient argument of Lemma 2.12 (arXiv:1311.5493v2, p. 12) to the consecutive-gap determinant expansion. For ranks representing the coordinate orders, they prove directly that an always positive determinant forces every cut coefficient to be nonnegative and an always negative determinant forces every cut coefficient to be nonpositive. C1 (fixed_exists_onePerCoordinate) uses both lemmas and supplies the forward implication of C2 (fixed_iff_formallyFixed)."
 
 related_formalizations: []
 
 status:
-  scope: "Lean 4.35 + Mathlib formalization resolving Conjectures 1 and 2 of Gioan, Sol and Subsol (arXiv:1602.01641v1), proving all 8 of 8 compared theorems in comparator.json (zero external Lean barriers; GioanSimplexFixity/Verify.lean checks axioms on all 8 public proved theorems in GioanSimplexFixity; GioanSimplexFixity/Sanity.lean provides 5 hypothesis-satisfiability witnesses and 56 affirmative and negative tests covering all 26 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders). The exhaustive census of five-point configurations in the finding's evidence folder is not formalized."
+  scope: "Lean 4.35 + Mathlib formalization resolving Conjectures 1 and 2 of Gioan, Sol and Subsol (arXiv:1602.01641v1), proving all 8 of 8 compared theorems in comparator.json (zero external Lean barriers; GioanSimplexFixity/Verify.lean checks axioms on all 8 public proved theorems in GioanSimplexFixity; GioanSimplexFixity/Sanity.lean provides 5 hypothesis-satisfiability witnesses and 56 affirmative and negative tests covering all 26 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders). The public package for the companion paper (https://mathdiscoveries.org/results/arxiv-1602-01641-gioan-sol-subsol-simplex-fixity) includes the census program and its output. The program enumerates all 5,097 equivalence classes of five-point linear ordering configurations by exact integer arithmetic outside Lean. Of the 36 fixed classes, 19 are formally fixed by expansion and 17 are counterexamples to Conjecture 2. No compared theorem states or uses this census."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -105,7 +105,7 @@ alignment:
     - name: "fixed_iff_formallyFixed"
       informal: "Conjecture 1 of Gioan, Sol and Subsol holds in every dimension: a linear ordering configuration is fixed if and only if it is formally fixed."
     - name: "det_eq_sum_expansion"
-      informal: "Over every commutative ring, subtracting column j from column i and expanding along column i writes the determinant as the sum over coordinates k of (-1)^(i+k+1) (x(i,k) - x(j,k)) times the determinant with point i and coordinate k deleted."
+      informal: "Over every commutative ring, for distinct i and j, subtracting column j from column i and expanding along column i writes the determinant as the sum over coordinates k of (-1)^(i+k+1) (x(i,k) - x(j,k)) times the determinant with point i and coordinate k deleted."
     - name: "fixed_of_formallyFixedByExpansion"
       informal: "Observation 2 of the source: a linear ordering configuration that is formally fixed by expansion is fixed."
     - name: "counterexample_isLinear"
